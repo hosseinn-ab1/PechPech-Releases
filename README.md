@@ -1,2 +1,8 @@
-# PechPech-Releases
-Official PechPech Windows installer and signed update distribution. No application source code.
+# PechPech Releases | دانلود پچ‌پچ
+
+مخزن دانلود نصاب ویندوز و فایل‌های به‌روزرسانی امضاشدهٔ پچ‌پچ. سورس برنامه در این مخزن قرار نمی‌گیرد.
+
+- [دانلودها و توضیحات نسخه‌ها](https://github.com/hosseinn-ab1/PechPech-Releases/releases)
+- [وب‌سایت پچ‌پچ](https://pechroom.ir)
+
+هنوز نسخه‌ای در این مخزن منتشر نشده است.
