@@ -1,8 +1,7 @@
-# PechPech Releases | دانلود پچ‌پچ
+# PechPech Releases | پچ‌پچ ویندوز
 
-مخزن دانلود نصاب ویندوز و فایل‌های به‌روزرسانی امضاشدهٔ پچ‌پچ. سورس برنامه در این مخزن قرار نمی‌گیرد.
+نصاب رسمی ویندوز x64 و فید به‌روزرسانی امضاشده در این مخزن منتشر می‌شوند. سورس برنامه در این مخزن نیست.
 
-- [دانلودها و توضیحات نسخه‌ها](https://github.com/hosseinn-ab1/PechPech-Releases/releases)
-- [وب‌سایت پچ‌پچ](https://pechroom.ir)
+**[آخرین نسخهٔ ویندوز](https://github.com/hosseinn-ab1/PechPech-Releases/releases/latest)** · [همهٔ انتشارها](https://github.com/hosseinn-ab1/PechPech-Releases/releases) · [وب‌سایت پچ‌پچ](https://pechroom.ir)
 
-هنوز نسخه‌ای در این مخزن منتشر نشده است.
+برای نصب دستی، فایل `Setup.exe` را از بخش **Assets** نسخه بگیرید. اگر پیش‌نمایش خصوصی یا نسخهٔ ۱.۰.۰ را دارید، ابتدا یک‌بار نصاب رسمی را اجرا کنید. فایل‌های `.sig` و `latest.json` فقط برای آپدیت‌گر هستند.
