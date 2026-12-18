@@ -7,7 +7,7 @@
 <p dir="rtl">از گپ دونفره و اتاق صوتی تا دورهمی تصویری و فضای اختصاصی جمع‌تان.</p>
 
 <p dir="rtl">
-  <a href="https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.6/PechPech-1.0.6-Windows-x64-Setup.exe"><img src="assets/get-windows.svg" width="240" alt="دانلود مستقیم نسخهٔ رسمی ویندوز x64" /></a>
+  <a href="https://github.com/hosseinn-ab1/PechPech-Releases/releases/latest/download/PechPech-Windows-x64-Setup.exe"><img src="assets/get-windows.svg" width="240" alt="دانلود مستقیم نسخهٔ رسمی ویندوز x64" /></a>
   <a href="https://app.pechroom.ir/"><img src="assets/open-web.svg" width="240" alt="ورود به پیام‌رسان وب، بدون نصب" /></a>
 </p>
 
@@ -31,15 +31,13 @@
 
 | دستگاه | راه دسترسی |
 | :--- | :--- |
-| **ویندوز x64** | [دانلود مستقیم EXE نسخهٔ ۱.۰.۶](https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.6/PechPech-1.0.6-Windows-x64-Setup.exe) · [آخرین انتشار](https://github.com/hosseinn-ab1/PechPech-Releases/releases/latest) |
+| **ویندوز x64** | [دانلود پچ‌پچ برای ویندوز](https://github.com/hosseinn-ab1/PechPech-Releases/releases/latest/download/PechPech-Windows-x64-Setup.exe) · [آخرین انتشار](https://github.com/hosseinn-ab1/PechPech-Releases/releases/latest) |
 | **اندروید و آیفون** | [نسخهٔ وب](https://app.pechroom.ir/) در مرورگر؛ APK یا اپ بومی iOS منتشر نشده است. |
 | **مک و لینوکس** | [نسخهٔ وب](https://app.pechroom.ir/) در مرورگر؛ نصاب بومی در این مخزن منتشر نشده است. |
 
-**نسخهٔ دستی ۱.۰.۶ Plus ویندوز:** [دانلود EXE با صفحهٔ شروع تازه](https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.6-plus/PechPech-1.0.6-Plus-Windows-x64-Setup.exe) · [جزئیات انتشار](https://github.com/hosseinn-ab1/PechPech-Releases/releases/tag/v1.0.6-plus) · [SHA-256](https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.6-plus/SHA256SUMS.txt). Plus همان نسخهٔ ۱.۰.۶ است و از فید آپدیت خودکار دریافت نمی‌شود.
+برای نصب دستی فقط **EXE** لازم است. [بررسی SHA-256](https://github.com/hosseinn-ab1/PechPech-Releases/releases/latest/download/SHA256SUMS.txt). فایل‌های `.sig` و `latest.json` به به‌روزرسانی خودکار برنامه مربوط‌اند.
 
-برای نصب دستی فقط **EXE** لازم است. [بررسی SHA-256 نسخهٔ ۱.۰.۶](https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.6/SHA256SUMS.txt). فایل‌های `.sig` و `latest.json` به به‌روزرسانی خودکار برنامه مربوط‌اند.
-
-> اگر نسخهٔ ۱.۰.۰ یا پیش‌نمایش ۱.۰.۳ را دارید، ابتدا EXE رسمی را یک‌بار دستی نصب کنید تا نسخه‌های امضاشدهٔ بعدی از داخل برنامه قابل دریافت باشند.
+> اگر نسخهٔ رسمی را نصب کرده‌اید، از کنار ساعت ویندوز `Quit PechPech` را بزنید و دوباره برنامه را باز کنید. به‌روزرسانی از داخل برنامه انجام می‌شود. نصب دستی برای نصب تازه یا نسخه‌های فاقد آپدیت‌گر است.
 
 <img src="assets/orbit-divider.svg" width="100%" alt="" />
 
@@ -145,7 +143,7 @@
 
 ## شروع در سه قدم
 
-1. **باز کنید.** [نسخهٔ وب](https://app.pechroom.ir/) را باز کنید یا [نصاب ویندوز](https://github.com/hosseinn-ab1/PechPech-Releases/releases/latest) را بگیرید. برنامهٔ ویندوز از قبل برای اتصال تنظیم شده است.
+1. **باز کنید.** [نسخهٔ وب](https://app.pechroom.ir/) را باز کنید یا [نصاب ویندوز](https://github.com/hosseinn-ab1/PechPech-Releases/releases/latest/download/PechPech-Windows-x64-Setup.exe) را بگیرید. برنامهٔ ویندوز از قبل برای اتصال تنظیم شده است.
 2. **وارد شوید.** با حساب‌تان وارد شوید. اگر ثبت‌نام فعال باشد، گزینهٔ `Create account` در صفحهٔ ورود نمایش داده می‌شود.
 3. **گپ بزنید.** یک کانال یا پیام خصوصی را باز کنید. برای اتاق صوتی یا تماس، میکروفون و خروجی صدا را در `Voice & Audio` بررسی کنید.
 
@@ -157,18 +155,27 @@
 
 ## تاریخچهٔ نسخه‌ها
 
-### ۱.۰.۶ · آخرین انتشار رسمی ویندوز
+### آخرین انتشار رسمی ویندوز · صفحهٔ شروع تازه
 
-[جزئیات انتشار](https://github.com/hosseinn-ab1/PechPech-Releases/releases/tag/v1.0.6) · [دریافت نصاب ویندوز x64](https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.6/PechPech-1.0.6-Windows-x64-Setup.exe)
+[جزئیات انتشار](https://github.com/hosseinn-ab1/PechPech-Releases/releases/latest)
+
+صفحهٔ شروع پچ‌پچ شمارهٔ نسخه و وضعیت واقعی به‌روزرسانی را نشان می‌دهد. اگر بررسی ناموفق بماند، می‌توانید دوباره تلاش کنید یا اجازه دهید برنامه با نسخهٔ نصب‌شده باز شود.
+
+<details dir="rtl">
+<summary><strong>۱.۰.۶ · تم‌ها و والپیپرها</strong></summary>
+
+[جزئیات انتشار](https://github.com/hosseinn-ab1/PechPech-Releases/releases/tag/v1.0.6)
 
 - **والپیپرهای ۱.۰.۶** · ده تصویر، از جمله دو منظرهٔ روز و شب صفحهٔ ورود، با پیش‌نمایش و تنظیم مستقل هر تصویر.
 - **تغییرات ظاهری ۱.۰.۵** · چهار حالت نمایش، رنگ دلخواه و تم شیشه‌ای تیرهٔ iOS در همین نصاب عرضه می‌شوند. ارتقا از نسخهٔ رسمی ۱.۰.۳ مستقیم است.
 
 
+</details>
+
 <details dir="rtl">
 <summary><strong>۱.۰.۳ · اولین انتشار رسمی ویندوز با به‌روزرسانی خودکار</strong></summary>
 
-**۱۶ دسامبر ۲۰۲۶** · [جزئیات انتشار](https://github.com/hosseinn-ab1/PechPech-Releases/releases/tag/v1.0.3) · [دانلود مستقیم EXE](https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.3/PechPech-1.0.3-Windows-x64-Setup.exe)
+**۱۶ دسامبر ۲۰۲۶** · [جزئیات انتشار](https://github.com/hosseinn-ab1/PechPech-Releases/releases/tag/v1.0.3)
 
 - اولین نصاب عمومی ویندوز x64 با به‌روزرسانی خودکار و اعتبارسنجی امضای فایل.
 - صفحهٔ فارسی برای نمایش وضعیت بررسی، دریافت و نصب نسخهٔ تازه.
