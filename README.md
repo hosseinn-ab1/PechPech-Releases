@@ -170,13 +170,23 @@
 
 ## تاریخچهٔ نسخه‌ها
 
-### ۱.۰.۸ · آخرین انتشار رسمی ویندوز | پچ پچی
+### ۱.۰.۹ · آخرین انتشار رسمی ویندوز | بازشدن سریع‌تر
+
+[جزئیات انتشار ۱.۰.۹](https://github.com/hosseinn-ab1/PechPech-Releases/releases/tag/v1.0.9)
+
+- اگر سرویس آپدیت پاسخ ندهد یا دانلود متوقف بماند، نسخهٔ نصب‌شده باز می‌شود.
+- دکمهٔ **ورود به برنامه** اجازه می‌دهد از بررسی یا دریافت بگذرید. نصبِ شروع‌شده را قطع نمی‌کند.
+- مسیر [دانلود رسمی ویندوز x64](https://github.com/hosseinn-ab1/PechPech-Releases/releases/latest/download/PechPech-Windows-x64-Setup.exe) و آپدیت امضاشده بدون تغییر مانده‌اند.
+
+<details dir="rtl">
+<summary><strong>۱.۰.۸ · پچ پچی، دستیار رسمی پچ‌پچ</strong></summary>
 
 [جزئیات انتشار ۱.۰.۸](https://github.com/hosseinn-ab1/PechPech-Releases/releases/tag/v1.0.8)
 
 - پشتیبانی از دستیار رسمی با نشان BOT، دوستی خودکار و پیام خصوصی خوش‌آمدگویی پس از فعال‌سازی.
-- چیدمان آشنا، تم شیشه‌ای iOS، والپیپرها و صفحهٔ شروع به‌روزرسانی حفظ شده‌اند.
-- برای نصب تازه فقط از همان [دانلود رسمی ویندوز x64](https://github.com/hosseinn-ab1/PechPech-Releases/releases/latest/download/PechPech-Windows-x64-Setup.exe) استفاده کنید. اگر نسخهٔ رسمی را دارید، پچ‌پچ را کامل ببندید و دوباره باز کنید.
+- چیدمان آشنا، تم شیشه‌ای iOS و والپیپرها حفظ شدند.
+
+</details>
 
 <details dir="rtl">
 <summary><strong>۱.۰.۷ · صفحهٔ شروع تازه و دانلود واحد ویندوز</strong></summary>
