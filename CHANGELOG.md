@@ -6,6 +6,14 @@
 
 این تاریخچه، تغییرات ثبت‌شده در بسته‌های پروژه و اولین انتشار عمومی ویندوز را کنار هم نشان می‌دهد. **نسخهٔ سرور و نسخهٔ قابل دانلود ویندوز یکی نیستند**؛ نسخه‌های قدیمی‌تر لزوماً انتشار عمومی EXE نداشتند.
 
+## ۱.۰.۶ Plus · صفحهٔ شروع ویندوز (نصب دستی)
+
+[جزئیات انتشار](https://github.com/hosseinn-ab1/PechPech-Releases/releases/tag/v1.0.6-plus) · [نصاب مستقیم EXE](https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.6-plus/PechPech-1.0.6-Plus-Windows-x64-Setup.exe).
+
+- صفحهٔ بررسی به‌روزرسانی با طرح فارسی تازه و نمایش شمارهٔ نصب‌شده و وضعیت واقعی به‌روزرسانی.
+- امکان تلاش دوباره هنگام خطا، با ادامهٔ اجرا روی نسخهٔ نصب‌شده اگر بررسی ناموفق بماند.
+- شمارهٔ داخلی برنامه ۱.۰.۶ است. نسخهٔ پایدار و فید آپدیت خودکار بدون تغییر باقی مانده‌اند.
+
 ## ۱.۰.۶ · تم‌های تازه و والپیپرها
 
 **ویندوز x64:** [یادداشت انتشار ۱.۰.۶](https://github.com/hosseinn-ab1/PechPech-Releases/releases/tag/v1.0.6) · [نصاب مستقیم EXE](https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.6/PechPech-1.0.6-Windows-x64-Setup.exe).

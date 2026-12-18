@@ -35,6 +35,8 @@
 | **اندروید و آیفون** | [نسخهٔ وب](https://app.pechroom.ir/) در مرورگر؛ APK یا اپ بومی iOS منتشر نشده است. |
 | **مک و لینوکس** | [نسخهٔ وب](https://app.pechroom.ir/) در مرورگر؛ نصاب بومی در این مخزن منتشر نشده است. |
 
+**نسخهٔ دستی ۱.۰.۶ Plus ویندوز:** [دانلود EXE با صفحهٔ شروع تازه](https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.6-plus/PechPech-1.0.6-Plus-Windows-x64-Setup.exe) · [جزئیات انتشار](https://github.com/hosseinn-ab1/PechPech-Releases/releases/tag/v1.0.6-plus) · [SHA-256](https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.6-plus/SHA256SUMS.txt). Plus همان نسخهٔ ۱.۰.۶ است و از فید آپدیت خودکار دریافت نمی‌شود.
+
 برای نصب دستی فقط **EXE** لازم است. [بررسی SHA-256 نسخهٔ ۱.۰.۶](https://github.com/hosseinn-ab1/PechPech-Releases/releases/download/v1.0.6/SHA256SUMS.txt). فایل‌های `.sig` و `latest.json` به به‌روزرسانی خودکار برنامه مربوط‌اند.
 
 > اگر نسخهٔ ۱.۰.۰ یا پیش‌نمایش ۱.۰.۳ را دارید، ابتدا EXE رسمی را یک‌بار دستی نصب کنید تا نسخه‌های امضاشدهٔ بعدی از داخل برنامه قابل دریافت باشند.
